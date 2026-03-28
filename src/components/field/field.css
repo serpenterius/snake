@@ -1,0 +1,23 @@
+
+.field {
+
+    flex: 1;
+    display: grid;
+    border: 1px solid #ffffff;
+}
+
+.low {
+    grid-template-columns: repeat(15, 1fr);
+    grid-template-rows: repeat(15, 1fr);
+}
+
+.medium {
+    grid-template-columns: repeat(30, 1fr);
+    grid-template-rows: repeat(30, 1fr);
+}
+
+.high {
+    grid-template-columns: repeat(40, 1fr);
+    grid-template-rows: repeat(40, 1fr);
+}
+

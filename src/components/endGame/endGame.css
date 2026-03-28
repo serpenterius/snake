@@ -1,0 +1,15 @@
+.end-game-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    gap: 15px;
+}
+
+.retry-button {
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #00000000;
+    font-size: 16px;
+}
